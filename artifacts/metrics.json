@@ -1,0 +1,124 @@
+{
+ "iou": {
+  "sea": 0.9269,
+  "oil": 0.6779,
+  "look_alike": 0.3688,
+  "ship": 0.9849,
+  "land": 0.9436
+ },
+ "mean_iou": 0.7804,
+ "pixel_accuracy": 0.9367,
+ "oil": {
+  "precision": 0.8055,
+  "recall": 0.8106,
+  "f1": 0.808
+ },
+ "oil_threshold_sweep": [
+  {
+   "threshold": 0.1,
+   "precision": 0.6518,
+   "recall": 0.8921,
+   "f1": 0.7533
+  },
+  {
+   "threshold": 0.2,
+   "precision": 0.7194,
+   "recall": 0.8644,
+   "f1": 0.7852
+  },
+  {
+   "threshold": 0.3,
+   "precision": 0.7621,
+   "recall": 0.8416,
+   "f1": 0.7999
+  },
+  {
+   "threshold": 0.4,
+   "precision": 0.7931,
+   "recall": 0.8214,
+   "f1": 0.807
+  },
+  {
+   "threshold": 0.5,
+   "precision": 0.8187,
+   "recall": 0.8002,
+   "f1": 0.8094
+  },
+  {
+   "threshold": 0.6,
+   "precision": 0.842,
+   "recall": 0.7771,
+   "f1": 0.8083
+  },
+  {
+   "threshold": 0.7,
+   "precision": 0.8652,
+   "recall": 0.7505,
+   "f1": 0.8038
+  },
+  {
+   "threshold": 0.8,
+   "precision": 0.8905,
+   "recall": 0.7121,
+   "f1": 0.7914
+  },
+  {
+   "threshold": 0.9,
+   "precision": 0.926,
+   "recall": 0.6457,
+   "f1": 0.7609
+  }
+ ],
+ "scene_level_oil_detection": {
+  "min_oil_pixels": 30,
+  "scenes": 150,
+  "scenes_with_oil": 100,
+  "precision": 0.9798,
+  "recall": 0.97,
+  "f1": 0.9749
+ },
+ "oil_pixels_labelled_as": {
+  "sea": 0.1514,
+  "oil": 0.8106,
+  "look_alike": 0.0277,
+  "ship": 0.0,
+  "land": 0.0103
+ },
+ "confusion_matrix": [
+  [
+   1937667,
+   4075,
+   64855,
+   5,
+   10240
+  ],
+  [
+   3926,
+   21013,
+   719,
+   0,
+   266
+  ],
+  [
+   65356,
+   845,
+   77462,
+   0,
+   649
+  ],
+  [
+   11,
+   0,
+   0,
+   2281,
+   14
+  ],
+  [
+   4283,
+   155,
+   150,
+   5,
+   263623
+  ]
+ ]
+}
